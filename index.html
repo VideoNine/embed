@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 100%;
+            background: transparent;
+            overflow: hidden;
+        }
+
+        .grid {
+            width: 100%;
+            aspect-ratio: 720 / 544;
+            display: grid;
+            grid-template-columns: repeat(12, minmax(0, 1fr));
+            grid-template-rows: repeat(2, minmax(0, 1fr));
+            gap: 2.222%;
+            user-select: none;
+            pointer-events: none;
+        }
+
+        .tile {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #0d0d0e;
+        }
+
+        .span-7 { grid-column: span 7 / span 7; }
+        .span-5 { grid-column: span 5 / span 5; }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="tile span-7">
+            <video src="videos/work-1-preview.mp4" autoplay loop muted playsinline></video>
+        </div>
+        <div class="tile span-5">
+            <video src="videos/work-2-preview.mp4" autoplay loop muted playsinline></video>
+        </div>
+        <div class="tile span-5">
+            <video src="videos/work-3-preview.mp4" autoplay loop muted playsinline></video>
+        </div>
+        <div class="tile span-7">
+            <video src="videos/work-4-preview.mp4" autoplay loop muted playsinline></video>
+        </div>
+    </div>
+</body>
+</html>
